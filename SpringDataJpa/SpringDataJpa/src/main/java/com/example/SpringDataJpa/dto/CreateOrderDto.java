@@ -1,0 +1,12 @@
+package com.example.SpringDataJpa.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
+@AllArgsConstructor
+public class CreateOrderDto {
+    private String productName;
+}
